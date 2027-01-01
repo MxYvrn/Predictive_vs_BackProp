@@ -1,0 +1,4 @@
+# Intel Mac: 2.2.2 is the last PyTorch release with macOS x86_64 wheels
+torch==2.2.2
+numpy<2
+matplotlib==3.11.2
